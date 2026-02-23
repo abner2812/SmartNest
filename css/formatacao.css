@@ -1,0 +1,63 @@
+/* retirar todas as margens de todos os elementos*/
+*{
+    margin:0; /* margem externa*/
+    padding: 0; /*margem interna*/
+    box-sizing: border-box;
+}
+body{
+    background-image: url("../img/tela1.jpg");
+    background-size: 100%;
+    background-position: 0 - 100px;
+    color: #fff;
+    font-family: "arial";
+    margin: 15px;
+}
+h1{
+    font-size: 12pt;
+}
+h2{
+    font-size: 35pt;
+    margin-top: 80px;
+    
+}
+/*vamos fixar o rodape na parte inferior da tela. Utilizaremos a posiçao fixa com margem de base (botton)proxima de zero(0)*/
+#rodape{
+    position: fixed;
+    bottom: 20px;
+    display: flex;
+}
+#avancar{
+    display: flex;
+    background-color: #3a4556;
+    width: 250px;
+    border-radius: 50px;
+    align-items: center; /*alinhamento na vertical (cento)*/
+    justify-content: space-between; /*Dsitribuiu o conteudo dentro da área*/
+    margin-left: 20px;
+    padding-right: 20px;
+    border: 5px solid #162535;
+    font-family: Arial;
+
+}
+#voltar{
+    border: 1px solid #fff;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#avancar #play{
+    width: 50px;
+    height: 50px;
+    background-color: #fff;
+    border-radius: 50%;
+    color: #162535;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #3a4556;
+    font-family: Arial;
+    
+}
